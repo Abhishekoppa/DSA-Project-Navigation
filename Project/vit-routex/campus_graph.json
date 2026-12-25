@@ -1,0 +1,411 @@
+{
+  "nodes": [
+    {
+      "id": "main_gate",
+      "name": "Main Gate",
+      "short": "Gate",
+      "category": "gate",
+      "lat": 12.9691,
+      "lng": 79.155,
+      "x": 0.0,
+      "y": 0.3955
+    },
+    {
+      "id": "main_bldg",
+      "name": "Main Building (MGR)",
+      "short": "MB",
+      "category": "academic",
+      "lat": 12.9696,
+      "lng": 79.1572,
+      "x": 0.2292,
+      "y": 0.3421
+    },
+    {
+      "id": "anna_aud",
+      "name": "Anna Auditorium",
+      "short": "Anna",
+      "category": "academic",
+      "lat": 12.9702,
+      "lng": 79.1577,
+      "x": 0.2813,
+      "y": 0.2779
+    },
+    {
+      "id": "library",
+      "name": "Central Library",
+      "short": "Library",
+      "category": "library",
+      "lat": 12.9709,
+      "lng": 79.1586,
+      "x": 0.375,
+      "y": 0.2031
+    },
+    {
+      "id": "tt",
+      "name": "Technology Tower (TT)",
+      "short": "TT",
+      "category": "academic",
+      "lat": 12.9715,
+      "lng": 79.1598,
+      "x": 0.5,
+      "y": 0.139
+    },
+    {
+      "id": "sjt",
+      "name": "Silver Jubilee Tower",
+      "short": "SJT",
+      "category": "academic",
+      "lat": 12.9712,
+      "lng": 79.164,
+      "x": 0.9375,
+      "y": 0.171
+    },
+    {
+      "id": "foodys",
+      "name": "Foodys (SJT)",
+      "short": "Foodys",
+      "category": "food",
+      "lat": 12.9707,
+      "lng": 79.1633,
+      "x": 0.8646,
+      "y": 0.2245
+    },
+    {
+      "id": "greenos",
+      "name": "Greenos Food Court",
+      "short": "Greenos",
+      "category": "food",
+      "lat": 12.9688,
+      "lng": 79.159,
+      "x": 0.4167,
+      "y": 0.4276
+    },
+    {
+      "id": "sports",
+      "name": "Sports Complex",
+      "short": "Sports",
+      "category": "sports",
+      "lat": 12.9678,
+      "lng": 79.1622,
+      "x": 0.75,
+      "y": 0.5345
+    },
+    {
+      "id": "mens_a",
+      "name": "Men's Hostels (South)",
+      "short": "Hostel S",
+      "category": "hostel",
+      "lat": 12.9662,
+      "lng": 79.1588,
+      "x": 0.3958,
+      "y": 0.7055
+    },
+    {
+      "id": "mens_b",
+      "name": "Men's Hostels (North)",
+      "short": "Hostel N",
+      "category": "hostel",
+      "lat": 12.9728,
+      "lng": 79.1563,
+      "x": 0.1354,
+      "y": 0.0
+    },
+    {
+      "id": "ladies",
+      "name": "Ladies Hostels",
+      "short": "Ladies",
+      "category": "hostel",
+      "lat": 12.9724,
+      "lng": 79.1646,
+      "x": 1.0,
+      "y": 0.0428
+    },
+    {
+      "id": "health",
+      "name": "Health Centre",
+      "short": "Health",
+      "category": "service",
+      "lat": 12.97,
+      "lng": 79.1556,
+      "x": 0.0625,
+      "y": 0.2993
+    }
+  ],
+  "edges": [
+    {
+      "from": "main_gate",
+      "to": "health",
+      "weight": 230
+    },
+    {
+      "from": "main_gate",
+      "to": "main_bldg",
+      "weight": 150
+    },
+    {
+      "from": "health",
+      "to": "main_bldg",
+      "weight": 350
+    },
+    {
+      "from": "main_bldg",
+      "to": "anna_aud",
+      "weight": 107
+    },
+    {
+      "from": "main_bldg",
+      "to": "greenos",
+      "weight": 268
+    },
+    {
+      "from": "main_bldg",
+      "to": "mens_b",
+      "weight": 461
+    },
+    {
+      "from": "anna_aud",
+      "to": "library",
+      "weight": 156
+    },
+    {
+      "from": "anna_aud",
+      "to": "mens_b",
+      "weight": 408
+    },
+    {
+      "from": "library",
+      "to": "tt",
+      "weight": 183
+    },
+    {
+      "from": "library",
+      "to": "greenos",
+      "weight": 297
+    },
+    {
+      "from": "tt",
+      "to": "sjt",
+      "weight": 570
+    },
+    {
+      "from": "tt",
+      "to": "mens_b",
+      "weight": 507
+    },
+    {
+      "from": "greenos",
+      "to": "mens_a",
+      "weight": 362
+    },
+    {
+      "from": "greenos",
+      "to": "sports",
+      "weight": 455
+    },
+    {
+      "from": "mens_a",
+      "to": "sports",
+      "weight": 511
+    },
+    {
+      "from": "sports",
+      "to": "foodys",
+      "weight": 430
+    },
+    {
+      "from": "foodys",
+      "to": "sjt",
+      "weight": 118
+    },
+    {
+      "from": "sjt",
+      "to": "ladies",
+      "weight": 186
+    },
+    {
+      "from": "foodys",
+      "to": "ladies",
+      "weight": 295
+    }
+  ],
+  "adjacency": {
+    "main_gate": [
+      {
+        "to": "health",
+        "weight": 230
+      },
+      {
+        "to": "main_bldg",
+        "weight": 150
+      }
+    ],
+    "main_bldg": [
+      {
+        "to": "main_gate",
+        "weight": 150
+      },
+      {
+        "to": "health",
+        "weight": 350
+      },
+      {
+        "to": "anna_aud",
+        "weight": 107
+      },
+      {
+        "to": "greenos",
+        "weight": 268
+      },
+      {
+        "to": "mens_b",
+        "weight": 461
+      }
+    ],
+    "anna_aud": [
+      {
+        "to": "main_bldg",
+        "weight": 107
+      },
+      {
+        "to": "library",
+        "weight": 156
+      },
+      {
+        "to": "mens_b",
+        "weight": 408
+      }
+    ],
+    "library": [
+      {
+        "to": "anna_aud",
+        "weight": 156
+      },
+      {
+        "to": "tt",
+        "weight": 183
+      },
+      {
+        "to": "greenos",
+        "weight": 297
+      }
+    ],
+    "tt": [
+      {
+        "to": "library",
+        "weight": 183
+      },
+      {
+        "to": "sjt",
+        "weight": 570
+      },
+      {
+        "to": "mens_b",
+        "weight": 507
+      }
+    ],
+    "sjt": [
+      {
+        "to": "tt",
+        "weight": 570
+      },
+      {
+        "to": "foodys",
+        "weight": 118
+      },
+      {
+        "to": "ladies",
+        "weight": 186
+      }
+    ],
+    "foodys": [
+      {
+        "to": "sports",
+        "weight": 430
+      },
+      {
+        "to": "sjt",
+        "weight": 118
+      },
+      {
+        "to": "ladies",
+        "weight": 295
+      }
+    ],
+    "greenos": [
+      {
+        "to": "main_bldg",
+        "weight": 268
+      },
+      {
+        "to": "library",
+        "weight": 297
+      },
+      {
+        "to": "mens_a",
+        "weight": 362
+      },
+      {
+        "to": "sports",
+        "weight": 455
+      }
+    ],
+    "sports": [
+      {
+        "to": "greenos",
+        "weight": 455
+      },
+      {
+        "to": "mens_a",
+        "weight": 511
+      },
+      {
+        "to": "foodys",
+        "weight": 430
+      }
+    ],
+    "mens_a": [
+      {
+        "to": "greenos",
+        "weight": 362
+      },
+      {
+        "to": "sports",
+        "weight": 511
+      }
+    ],
+    "mens_b": [
+      {
+        "to": "main_bldg",
+        "weight": 461
+      },
+      {
+        "to": "anna_aud",
+        "weight": 408
+      },
+      {
+        "to": "tt",
+        "weight": 507
+      }
+    ],
+    "ladies": [
+      {
+        "to": "sjt",
+        "weight": 186
+      },
+      {
+        "to": "foodys",
+        "weight": 295
+      }
+    ],
+    "health": [
+      {
+        "to": "main_gate",
+        "weight": 230
+      },
+      {
+        "to": "main_bldg",
+        "weight": 350
+      }
+    ]
+  }
+}

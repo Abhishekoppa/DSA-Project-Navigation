@@ -1,0 +1,40 @@
+{
+  "_note": "lat/lng are APPROXIMATE placeholders. Replace each with exact values (right-click the building in Google Maps or OpenStreetMap -> copy coordinates), then run build_graph.py.",
+  "nodes": [
+    { "id": "main_gate",  "name": "Main Gate",              "short": "Gate",   "category": "gate",     "lat": 12.9691, "lng": 79.1550 },
+    { "id": "main_bldg",  "name": "Main Building (MGR)",    "short": "MB",     "category": "academic", "lat": 12.9696, "lng": 79.1572 },
+    { "id": "anna_aud",   "name": "Anna Auditorium",        "short": "Anna",   "category": "academic", "lat": 12.9702, "lng": 79.1577 },
+    { "id": "library",    "name": "Central Library",        "short": "Library","category": "library",  "lat": 12.9709, "lng": 79.1586 },
+    { "id": "tt",         "name": "Technology Tower (TT)",  "short": "TT",     "category": "academic", "lat": 12.9715, "lng": 79.1598 },
+    { "id": "sjt",        "name": "Silver Jubilee Tower",   "short": "SJT",    "category": "academic", "lat": 12.9712, "lng": 79.1640 },
+    { "id": "foodys",     "name": "Foodys (SJT)",           "short": "Foodys", "category": "food",     "lat": 12.9707, "lng": 79.1633 },
+    { "id": "greenos",    "name": "Greenos Food Court",     "short": "Greenos","category": "food",     "lat": 12.9688, "lng": 79.1590 },
+    { "id": "sports",     "name": "Sports Complex",         "short": "Sports", "category": "sports",   "lat": 12.9678, "lng": 79.1622 },
+    { "id": "mens_a",     "name": "Men's Hostels (South)",  "short": "Hostel S","category": "hostel",  "lat": 12.9662, "lng": 79.1588 },
+    { "id": "mens_b",     "name": "Men's Hostels (North)",  "short": "Hostel N","category": "hostel",  "lat": 12.9728, "lng": 79.1563 },
+    { "id": "ladies",     "name": "Ladies Hostels",         "short": "Ladies", "category": "hostel",   "lat": 12.9724, "lng": 79.1646 },
+    { "id": "health",     "name": "Health Centre",          "short": "Health", "category": "service",  "lat": 12.9700, "lng": 79.1556 }
+  ],
+  "edges": [
+    ["main_gate", "library"],
+    ["main_gate", "health"],
+    ["main_gate", "main_bldg"],
+    ["health", "main_bldg"],
+    ["main_bldg", "anna_aud"],
+    ["main_bldg", "greenos"],
+    ["main_bldg", "mens_b"],
+    ["anna_aud", "library"],
+    ["anna_aud", "mens_b"],
+    ["library", "tt"],
+    ["library", "greenos"],
+    ["tt", "sjt"],
+    ["tt", "mens_b"],
+    ["greenos", "mens_a"],
+    ["greenos", "sports"],
+    ["mens_a", "sports"],
+    ["sports", "foodys"],
+    ["foodys", "sjt"],
+    ["sjt", "ladies"],
+    ["foodys", "ladies"]
+  ]
+}
